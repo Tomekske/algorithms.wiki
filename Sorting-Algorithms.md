@@ -112,6 +112,13 @@ end procedure
 - **Not Suitable for Large-Scale Applications:** Due to its relatively high time complexity, insertion sort is not commonly used in large-scale applications or scenarios where performance is a critical factor. More efficient sorting algorithms like merge sort or quicksort are preferred in such cases
 - **Unstable Sorting:** It does not guarantee the preservation of the relative order of equal elements during the sorting process
 
+## Usage
+**Small Data Sets:** Insertion sort performs well on small data sets.
+**Partially Sorted Data:** Insertion sort is beneficial for partially sorted data or data sets with a few out-of-order elements. It efficiently inserts elements into their correct positions within the sorted portion of the array, making it effective for somewhat ordered input data.
+**Online Sorting:** Insertion sort is well-suited for continuously changing or streaming data, as it can efficiently maintain a sorted array by incorporating new elements incrementally.
+**Adaptive Sorting:** Insertion sort is efficient for partially sorted data, minimizing comparisons and swaps needed
+**Stable Sorting:** Insertion sort's stability makes it advantageous for preserving the original order of equivalent elements during sorting
+
 # Merge Sort
 The Merge Sort algorithm is a divide-and-conquer algorithm that aims to sort an array or a list of elements. It follows the following steps:
 
@@ -183,6 +190,13 @@ end procedure
 - **Not In-place:** Merge Sort does not sort the array in-place. It needs additional memory proportional to the size of the input array to perform the merging process. This can be a limitation when memory usage is a concern.
 - **Recursive Nature:** Merge Sort is implemented recursively, which incurs function call overhead and requires a recursive stack. This can lead to performance issues when sorting extremely large arrays due to the recursion depth.
 - **Non-adaptive:** Merge Sort does not take advantage of any existing order or partially sorted nature of the input array. It performs the same number of comparisons and merges regardless of the initial order of elements, making it less efficient in certain scenarios.
+
+## Usage
+**Large Data Sets:** Merge sort is an efficient choice for large data sets with a predictable time complexity of O(n log n). It divides the array, sorts the smaller parts recursively, and merges them, ensuring reliable performance for substantial amounts of data.
+**Stability:** Merge sort's stability makes it advantageous for preserving the original order of equivalent elements during sorting
+**External Sorting:** Merge sort is well-suited for external sorting, where data resides on slower external storage devices like hard drives. It minimizes data movement during merging operations, making it efficient for handling large data sets with slower external storage access.
+**Parallelization:** Merge sort can be easily parallelized due to its divide-and-conquer nature.
+**Stability over Time Complexity:** Merge sort offers consistent performance, although it may not have the fastest average case time complexity compared to algorithms like quicksort. It ensures a worst-case time complexity of O(n log n), making it a reliable choice when predictable sorting performance is desired.
 
 # Quick Sort
 
