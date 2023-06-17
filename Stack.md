@@ -17,8 +17,6 @@ A stack is a linear data structure that follows the Last-In-First-Out (LIFO) pri
 
 **Additional operations**
 - **Peek:** Access the top element of the stack without removing it
-- **IsEmpty:** Checks if the stack is empty
-- **IsFull:** Checks if the stack is full
 - **Size:** Returns the number of elements in the stack
 - **Clear:** Removes all elements from the stack
 
@@ -81,12 +79,6 @@ end class
 ### Complexity
 - **Time:** $O(1)$
 - **Space:** $O(1)$
-
-## IsEmpty Operation
-### Pseudo Code
-
-## IsFull Operation
-### Pseudo Code
 
 ## Size Operation
 ### Pseudo Code
