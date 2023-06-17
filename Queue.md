@@ -12,26 +12,22 @@ A queue is a data structure that follows the First-In-First-Out (FIFO) principle
 
 # Operations
 **Main operations**
-- **Enqueue:** Adds an element to the top of the stack
-- **Dequeue:** Removes the top element from the stack
+- **Enqueue:** Adds an element to the top of the queue
+- **Dequeue:** Removes the top element from the queue
 
 **Additional operations**
-- **Peek:** Access the top element of the stack without removing it
-- **Size:** Returns the number of elements in the stack
-- **Clear:** Removes all elements from the stack
+- **Peek:** Access the top element of the queue without removing it
+- **Size:** Returns the number of elements in the queue
+- **Clear:** Removes all elements from the queue
 
 ## Push Operation
 ### Pseudo Code
 ```
 class
-    private stack: array
+    private queue: array
     
     procedure enqueue(item)
-        if stack is full then
-            return null
-        else
-            stack.add(item)
-        end if
+        queue.add(item)
     end procedure
 end class
 ```
@@ -44,13 +40,13 @@ end class
 ### Pseudo Code
 ```
 class
-    private stack: array
+    private queue: array
     
     procedure dequeue()
-        if stack is empty then
+        if queue is empty then
             return null
         else
-            return remove stack[top]
+            return remove queue[head]
         end if
     end procedure
 end class
@@ -64,13 +60,13 @@ end class
 ### Pseudo Code
 ```
 class
-    private stack: array
+    private queue: array
     
     procedure peek()
-        if stack is empty then
+        if queue is empty then
             return null
         else
-            return stack[top]
+            return queue[top]
         end if
     end procedure
 end class
@@ -84,10 +80,10 @@ end class
 ### Pseudo Code
 ```
 class
-    private stack: array
+    private queue: array
     
     procedure size()
-        return stack.length()
+        return queue.length()
     end procedure
 end class
 ```
@@ -100,11 +96,11 @@ end class
 ### Pseudo Code
 ```
 class
-    private stack: array
+    private queue: array
     
-    function clearStack():
-        while stack is not empty do:
-            pop an element from the stack
+    function clear():
+        while queue is not empty do:
+            pop an element from the queue
         end while
     end function
 end class
@@ -116,12 +112,6 @@ end class
 
 # Pros and Cons
 **Pros:**
-- **LIFO Order:** This allows for easy and efficient access to the most recently added elements. This is particularly useful in scenarios where the order of operations or data is significant
-- **Simple Implementation:** Stacks are relatively simple to implement and understand
-- **Efficient Push and Pop Operations:** This makes stacks suitable for applications requiring frequent push and pop operations.
+
 
 **Cons:**
-- **Limited Access:** Elements can only be accessed from the top of the stack, and direct access to other elements requires removing all elements above them.
-- **Lack of Random Access:** To access elements lower in the stack, all the elements above them must be removed.
-- **Size Limitations:** If the stack exceeds its maximum capacity, additional memory allocation or resizing may be required.
-- **Lack of Sorting:** To sort elements in a stack, they need to be popped out, stored externally, sorted using other algorithms, and then pushed back onto the stack.
