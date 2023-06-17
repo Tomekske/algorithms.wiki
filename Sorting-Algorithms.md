@@ -56,7 +56,7 @@ end procedure
 
 - **Nearly Sorted Data:** Bubble sort performs reasonably well on data sets that are already partially or nearly sorted. It has a characteristic of "bubbling" larger elements to the end of the list with each pass. Therefore, if the input is already close to its sorted state, bubble sort can quickly detect and swap out of order adjacent elements, making it efficient in such cases.
 
-- Educational Purposes: Bubble sort is often used in educational settings to introduce the concept of sorting algorithms. Its simplicity and visualization make it an excellent tool for teaching basic sorting techniques and the concept of algorithmic complexity.
+- **Educational Purposes:** Bubble sort is often used in educational settings to introduce the concept of sorting algorithms. Its simplicity and visualization make it an excellent tool for teaching basic sorting techniques and the concept of algorithmic complexity.
 
 - **Performance Analysis:** Although bubble sort is not typically used in practical applications for large data sets, it can be useful for comparing the performance of other sorting algorithms. By comparing the number of comparisons and swaps required by bubble sort to other algorithms, one can gain insights into the efficiency of different sorting techniques.
 
