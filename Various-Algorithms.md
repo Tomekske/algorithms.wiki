@@ -30,3 +30,13 @@ end procedure
 
 **Space Complexity** 
 - **Worst:** $O(1)$
+
+## Pros and Cons
+
+**Pros:**
+- **Simplicity:** The findMaxValue algorithm is typically straightforward and easy to understand.
+- **Efficiency:** Linear time complexity $O(n)$, efficient for moderately sized datasets.
+
+**Cons:**
+- **Limited functionality:** Solely on finding the maximum value.
+- **Lack of optimization:** Not the most optimal solution for very large datasets. Other specialized algorithms or data structures, such as binary search trees or heaps, can offer faster maximum value retrieval for large collections of data.
