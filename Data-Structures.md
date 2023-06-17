@@ -4,3 +4,6 @@ The characteristics and details of each data structure are outlined by:
 * Complexity
 * Pros and Cons
 * Usage
+
+# Types of Data Structures
+- [Stack](https://github.com/Tomekske/algorithms/wiki/Stack)
