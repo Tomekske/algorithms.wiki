@@ -1,3 +1,3 @@
-- Sorting Algorithms
+- [Sorting Algorithms](https://github.com/Tomekske/algorithms/wiki/Sorting-Algorithms)
 - Searching Algorithms
 - Graph Algorithms
