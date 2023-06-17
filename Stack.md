@@ -38,6 +38,10 @@ class
 end class
 ```
 
+### Complexity
+- Time: $O(1)$
+- Space: $O(1)$
+
 ## Pop Operation
 
 ## Peek Operation
