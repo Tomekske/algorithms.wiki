@@ -1,0 +1,3 @@
+- Sorting Algorithms
+- Searching Algorithms
+- Graph Algorithms
