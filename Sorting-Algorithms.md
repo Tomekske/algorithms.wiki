@@ -113,18 +113,18 @@ The Merge Sort algorithm is a divide-and-conquer algorithm that aims to sort an 
 
 ## Pseudo Code
 ```
-procedure mergeSort(array)
-    if length(array) <= 1 then
-        return array
+procedure mergeSort(A: list)
+    if length(A) <= 1 then
+        return A
     else
-        middle = length(array) / 2
-        left = mergeSort(subarray(array, 0, middle))
-        right = mergeSort(subarray(array, middle, length(array)))
+        middle = length(A) / 2
+        left = mergeSort(subarray(A, 0, middle))
+        right = mergeSort(subarray(A, middle, length(array)))
         return merge(left, right)
     end if
 end procedure
 
-procedure merge(left, right)
+procedure merge(left: list, right: list)
     merged = []
     i = 0
     j = 0
