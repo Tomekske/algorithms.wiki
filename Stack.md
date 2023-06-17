@@ -43,6 +43,7 @@ end class
 - Space: $O(1)$
 
 ## Pop Operation
+### Pseudo Code
 ```
 class
     private stack: array
@@ -62,6 +63,7 @@ end class
 - Space: $O(1)$
 
 ## Peek Operation
+### Pseudo Code
 ```
 class
     private stack: array
@@ -80,12 +82,44 @@ end class
 - Space: $O(1)$
 
 ## IsEmpty Operation
+### Pseudo Code
 
 ## IsFull Operation
+### Pseudo Code
 
 ## Size Operation
+### Pseudo Code
+```
+class
+    private stack: array
+    
+    procedure size()
+        return stack.length()
+    end procedure
+end class
+```
+
+### Complexity
+- Time: $O(1)$
+- Space: $O(1)$
 
 ## Clear Operation
+### Pseudo Code
+```
+class
+    private stack: array
+    
+    function clearStack():
+        while stack is not empty do:
+            pop an element from the stack
+        end while
+    end function
+end class
+```
+
+### Complexity
+- Time: $O(n)$
+- Space: $O(1)$
 
 # Pros and Cons
 **Pros:**
