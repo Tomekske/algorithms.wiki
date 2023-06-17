@@ -1,3 +1,4 @@
 Algorithms are like a cookbook for solving computational problems. They rely on various data structures to organize and process information. By following step-by-step instructions, algorithms efficiently produce desired outcomes. From sorting data to optimizing operations, algorithms are versatile tools used in diverse fields. Understanding and implementing algorithms enhance problem-solving skills and empower us to make informed decisions. So, grab your algorithmic cookbook, learn about data structures, and embark on this exciting journey of unlocking the power of algorithms!
 
 - [Algorithms](https://github.com/Tomekske/algorithms/wiki/Algorithms)
+- [Data Structures](https://github.com/Tomekske/algorithms/wiki/Data-Structures)
