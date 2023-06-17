@@ -29,8 +29,8 @@ class
     private stack: array
     
     procedure push(item)
-        if isFull(stack) then
-            return "Stack Overflow"
+        if stack is full then
+            return null
         else
             stack.add(item)
         end if
@@ -48,10 +48,10 @@ class
     private stack: array
     
     procedure pop()
-        if isEmpty(stack) then
+        if stack is empty then
             return null
         else
-            stack.removeLast()
+            return remove stack[top]
         end if
     end procedure
 end class
@@ -62,6 +62,22 @@ end class
 - Space: $O(1)$
 
 ## Peek Operation
+```
+class
+    private stack: array
+    
+    procedure peek()
+        if stack is empty then
+            return null
+        else
+            return stack[top]
+        end if
+    end procedure
+end class
+```
+### Complexity
+- Time: $O(1)$
+- Space: $O(1)$
 
 ## IsEmpty Operation
 
