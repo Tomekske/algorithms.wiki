@@ -63,7 +63,7 @@ Here's how the insertion sort algorithm works:
 1. The result is a sorted list in ascending order
 
 The insertion sort algorithm has a time complexity of $O(n^2)$ in the worst and average cases, where n is the number of elements in the list. It performs well on small lists and is efficient for partially sorted or nearly sorted lists. It is also an in-place sorting algorithm, requiring only a constant amount of additional space.
-### Pseudo Code
+## Pseudo Code
 ```
 procedure insertionSort(A: list)
     n = length(A)
