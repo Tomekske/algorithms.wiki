@@ -49,3 +49,16 @@ end class
 ## Size Operation
 
 ## Clear Operation
+
+# Pros and Cons
+**Pros:**
+
+- **LIFO Order:** This allows for easy and efficient access to the most recently added elements. This is particularly useful in scenarios where the order of operations or data is significant
+- **Simple Implementation:** Stacks are relatively simple to implement and understand
+- **Efficient Push and Pop Operations:** This makes stacks suitable for applications requiring frequent push and pop operations.
+
+**Cons:**
+- **Limited Access:** Elements can only be accessed from the top of the stack, and direct access to other elements requires removing all elements above them.
+- **Lack of Random Access:** To access elements lower in the stack, all the elements above them must be removed.
+- **Size Limitations:** If the stack exceeds its maximum capacity, additional memory allocation or resizing may be required.
+- **Lack of Sorting:** To sort elements in a stack, they need to be popped out, stored externally, sorted using other algorithms, and then pushed back onto the stack.
