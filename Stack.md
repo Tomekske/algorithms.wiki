@@ -39,8 +39,8 @@ end class
 ```
 
 ### Complexity
-- Time: $O(1)$
-- Space: $O(1)$
+- **Time:** $O(1)$
+- **Space:** $O(1)$
 
 ## Pop Operation
 ### Pseudo Code
@@ -59,8 +59,8 @@ end class
 ```
 
 ### Complexity
-- Time: $O(1)$
-- Space: $O(1)$
+- **Time:** $O(1)$
+- **Space:** $O(1)$
 
 ## Peek Operation
 ### Pseudo Code
@@ -77,9 +77,10 @@ class
     end procedure
 end class
 ```
+
 ### Complexity
-- Time: $O(1)$
-- Space: $O(1)$
+- **Time:** $O(1)$
+- **Space:** $O(1)$
 
 ## IsEmpty Operation
 ### Pseudo Code
@@ -100,8 +101,8 @@ end class
 ```
 
 ### Complexity
-- Time: $O(1)$
-- Space: $O(1)$
+- **Time:** $O(1)$
+- **Space:** $O(1)$
 
 ## Clear Operation
 ### Pseudo Code
@@ -118,12 +119,11 @@ end class
 ```
 
 ### Complexity
-- Time: $O(n)$
-- Space: $O(1)$
+- **Time:** $O(n)$
+- **Space:** $O(1)$
 
 # Pros and Cons
 **Pros:**
-
 - **LIFO Order:** This allows for easy and efficient access to the most recently added elements. This is particularly useful in scenarios where the order of operations or data is significant
 - **Simple Implementation:** Stacks are relatively simple to implement and understand
 - **Efficient Push and Pop Operations:** This makes stacks suitable for applications requiring frequent push and pop operations.
