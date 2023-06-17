@@ -32,7 +32,7 @@ class
         if isFull(stack) then
             return "Stack Overflow"
         else
-            stack.push(item)
+            stack.add(item)
         end if
     end procedure
 end class
@@ -43,6 +43,23 @@ end class
 - Space: $O(1)$
 
 ## Pop Operation
+```
+class
+    private stack: array
+    
+    procedure pop()
+        if isEmpty(stack) then
+            return null
+        else
+            stack.removeLast()
+        end if
+    end procedure
+end class
+```
+
+### Complexity
+- Time: $O(1)$
+- Space: $O(1)$
 
 ## Peek Operation
 
