@@ -1,9 +1,10 @@
 The characteristics and details of each data structure are outlined by:
 
-* Pseudo Code
-* Complexity
-* Pros and Cons
 * Usage
+* Operations
+  * Pseudo Code
+  * Complexity
+* Pros and Cons
 
 # Types of Data Structures
 - [Stack](https://github.com/Tomekske/algorithms/wiki/Stack)
