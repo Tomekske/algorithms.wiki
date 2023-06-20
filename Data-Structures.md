@@ -11,3 +11,4 @@ The characteristics and details of each data structure are outlined by:
 - [Priority Queues](https://github.com/Tomekske/algorithms/wiki/Priority-Queues)
 - [Linked Lists](https://github.com/Tomekske/algorithms/wiki/Linked-List)
 - [Trees](https://github.com/Tomekske/algorithms/wiki/Trees)
+- [Tries](https://github.com/Tomekske/algorithms/wiki/Tries)
