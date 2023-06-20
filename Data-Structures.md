@@ -8,3 +8,4 @@ The characteristics and details of each data structure are outlined by:
 # Types of Data Structures
 - [Stack](https://github.com/Tomekske/algorithms/wiki/Stack)
 - [Queue](https://github.com/Tomekske/algorithms/wiki/Queue)
+- [Linked Lists](https://github.com/Tomekske/algorithms/wiki/Linked-List)
