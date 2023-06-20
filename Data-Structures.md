@@ -13,3 +13,4 @@ The characteristics and details of each data structure are outlined by:
 - [Trees](https://github.com/Tomekske/algorithms/wiki/Trees)
 - [Tries](https://github.com/Tomekske/algorithms/wiki/Tries)
 - [Hash Tables](https://github.com/Tomekske/algorithms/wiki/Hash-Tables)
+- [Hash Sets and Hash Maps]
