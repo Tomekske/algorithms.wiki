@@ -43,15 +43,6 @@ end function
 
 # Binary Search
 ## Pseudo Code
-## Complexity
-## Pros and Cons
-## Usage
-## Complexity
-## Pros and Cons
-## Usage
-
-# Binary Search
-## Pseudo Code
 ```
 function binarySearch(list, target):
     low = 0
@@ -95,3 +86,5 @@ end function
 - **Static Data:** Binary search is well-suited for static or unchanging datasets. Since it requires a sorted list, it is best applied when the data does not undergo frequent modifications or updates.
 - **Efficient Retrieval:** When there is a need to retrieve specific elements from a sorted collection or find the position of a particular value, binary search provides an efficient solution.
 - **Performance Optimization:** Binary search is often used to optimize search operations. For instance, it can be utilized to improve the performance of search algorithms in databases or when searching for specific items in large datasets.
+
+# Jump Sort
