@@ -42,6 +42,10 @@ end function
 - **Sequential Data Access:** Linear search is effective when the data being searched is stored sequentially in memory or requires sequential access
 
 # Binary Search
+Binary Search is a searching algorithm used to locate a target element in a sorted array efficiently. It follows a divide-and-conquer approach, repeatedly dividing the search range in half until the target element is found or determined to be absent.
+
+The algorithm starts by comparing the target element with the middle element of the array. If they match, the search is successful. If the target is smaller, the search continues in the lower half of the array. If the target is larger, the search continues in the upper half. This process is repeated until the target is found or the search range is reduced to zero.
+
 ## Pseudo Code
 ```
 function binarySearch(list, target):
