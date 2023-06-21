@@ -87,4 +87,10 @@ end function
 - **Efficient Retrieval:** When there is a need to retrieve specific elements from a sorted collection or find the position of a particular value, binary search provides an efficient solution.
 - **Performance Optimization:** Binary search is often used to optimize search operations. For instance, it can be utilized to improve the performance of search algorithms in databases or when searching for specific items in large datasets.
 
-# Jump Sort
+# Jump Search
+
+# Interpolation Search
+
+# Exponential Search
+
+# Fibonacci Search
