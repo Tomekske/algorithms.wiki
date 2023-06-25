@@ -2,7 +2,7 @@
 |----------------------|------------------|------------------|-----------------|------------------|
 | Linear Search        | $O(n)$           | $O(n)$           | $O(1)$          | $O(1)$           |
 | Binary Search        | $O(log.n)$       | $O(log.n)$       | $O(1)$          | $O(1)$           |
-| Jump Search          | $O(sqrt(n))$     | $O(sqrt(n))$     | $O(1)$          | $O(1)$           |
+| Jump Search          | $O(\sqrt(n))$     | $O(\sqrt(n))$     | $O(1)$          | $O(1)$           |
 
 # Linear Search
 Linear search is a simple search algorithm used to find the presence of a target value within a list or array of elements. It sequentially checks each element of the list until either the target value is found or the end of the list is reached.
