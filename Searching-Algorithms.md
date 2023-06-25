@@ -123,6 +123,8 @@ procedure jumpSearch(array: sorted array, target: element)
     // Perform linear search in the found block
     while array[prev] < target do
         prev = prev + 1
+
+        // If we reached next block or end of array, element is not present.
         if prev == min(step, n) then
             return -1  // Element not found
     
